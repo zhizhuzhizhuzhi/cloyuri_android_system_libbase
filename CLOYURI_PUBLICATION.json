@@ -1,0 +1,8 @@
+{
+  "path": "system/libbase",
+  "repository": "cloyuri_android_system_libbase",
+  "source_revision": "51736b0ce34f8dded25e772c7f8efc9bb7731371",
+  "history": "current source snapshot; upstream ancestry is not included",
+  "excluded_files": [],
+  "verified_upstream_test_keys": []
+}
